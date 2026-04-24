@@ -1,0 +1,7 @@
+# Update History
+
+## 2026-04-24
+- รันคำสั่ง `/audit` ตรวจสอบคุณภาพหน้าเว็บ `index.html` ของโปรเจกต์ Anniversary 5 Months
+- สร้างรายงานการตรวจสอบปัญหาด้าน Accessibility, Performance, Theming และ Responsive Design
+- **Refactoring**: แยก CSS (`style.css`), JavaScript (`script.js`) และสร้างไฟล์สำหรับตั้งค่า (`config.js`)
+- **Dynamic Content**: ปรับปรุงให้หน้าเว็บดึงข้อมูลจาก `config.js` มาแสดงผลโดยอัตโนมัติ เพื่อให้ผู้ใช้ปรับแต่งข้อความได้สะดวกโดยไม่ต้องแก้โค้ด HTML

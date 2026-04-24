@@ -1,0 +1,12 @@
+# Development Plan
+
+## Current State
+- ตรวจสอบคุณภาพ (`/audit`) ของหน้าเว็บ Anniversary 5 Months เสร็จสิ้น
+- แยก CSS, Script ออกจาก `index.html` และสร้างระบบ `config.js` เพื่อให้ปรับแต่งข้อมูลได้ง่ายเสร็จสิ้น
+
+## Next Steps
+- ใช้คำสั่ง `/normalize` เพื่อปรับปรุงเรื่อง Theming (แก้สี Contrast และเปลี่ยน Hard-coded colors เป็น CSS variables)
+- ใช้คำสั่ง `/optimize` เพื่อปรับปรุงประสิทธิภาพ (ลดการใช้ DOM ซ้ำซ้อนของอนิเมชั่น, แก้ไขเรื่อง CSS Filters ที่กินทรัพยากร)
+- ใช้คำสั่ง `/harden` เพื่อปรับปรุงเรื่อง Accessibility (เพิ่ม `aria-hidden` ให้รูปภาพตกแต่งและอนุภาคตกแต่งต่างๆ, เพิ่ม Focus Indicator)
+- ใช้คำสั่ง `/simplify` เพื่อตัดส่วนตกแต่งที่ฟุ่มเฟือย (`.deco-strip`) ออกตามหลัก Design
+- ใช้คำสั่ง `/adapt` เพื่อปรับแต่งขนาดให้รองรับทุกหน้าจอ
