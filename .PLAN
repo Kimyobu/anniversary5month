@@ -3,6 +3,9 @@
 ## Current State
 - ตรวจสอบคุณภาพ (`/audit`) ของหน้าเว็บ Anniversary 5 Months เสร็จสิ้น
 - แยก CSS, Script ออกจาก `index.html` และสร้างระบบ `config.js` เพื่อให้ปรับแต่งข้อมูลได้ง่ายเสร็จสิ้น
+- เพิ่มระบบรองรับการใช้รูปภาพ (PNG, JPG, etc.) แทน Emoji ในไฟล์ `config.js`
+- เพิ่มระบบเพลงประกอบ (Background Music) พร้อมปุ่ม Pause/Play ที่มุมขวาล่างเสร็จสิ้น
+- อัปเดตเนื้อหา Our Story (Timeline) จากไฟล์ story.txt เรียบร้อย
 
 ## Next Steps
 - ใช้คำสั่ง `/normalize` เพื่อปรับปรุงเรื่อง Theming (แก้สี Contrast และเปลี่ยน Hard-coded colors เป็น CSS variables)

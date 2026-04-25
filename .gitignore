@@ -1,1 +1,19 @@
 .agent/
+
+# ละเว้นไฟล์ทั้งหมดในโฟลเดอร์ images
+images/*
+
+# ยกเว้นไฟล์ hello_kitty.png
+!images/hello_kitty.png
+
+# อนุญาตให้เข้าถึงโฟลเดอร์ favorites
+!images/favorites/
+
+# ละเว้นไฟล์ทั้งหมดในโฟลเดอร์ favorites
+images/favorites/*
+
+# ยกเว้นโฟลเดอร์ 256x256 และไฟล์ทั้งหมดในนั้น
+!images/favorites/256x256/
+!images/favorites/256x256/*
+
+story.txt

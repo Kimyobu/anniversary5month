@@ -518,7 +518,7 @@ section {
 }
 
 .fav-card .fav-emoji {
-  font-size: 3.2rem;
+  font-size: 6.5rem; /* ปรับให้ใหญ่ขึ้นตามต้องการ */
 }
 
 .fav-card:nth-child(1) {
@@ -741,5 +741,63 @@ footer .footer-hearts {
   100% {
     opacity: 0;
     transform: translate(var(--tx), var(--ty)) scale(.3);
+  }
+}
+
+/* ========== MUSIC CONTROL BUTTON ========== */
+.music-control {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background: white;
+  border: 3px solid var(--sakura);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 6px 20px rgba(236, 72, 153, 0.3);
+  transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  animation: floatMusic 3s ease-in-out infinite;
+}
+
+.music-control:hover {
+  transform: scale(1.1) rotate(5deg);
+  box-shadow: 0 8px 25px rgba(236, 72, 153, 0.4);
+}
+
+.music-icon {
+  font-size: 1.6rem;
+  line-height: 1;
+}
+
+.music-control.paused {
+  filter: grayscale(1);
+  opacity: 0.8;
+  border-color: #cbd5e1;
+}
+
+@keyframes floatMusic {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(8deg);
+  }
+}
+
+/* ปรับตำแหน่งบนมือถือ */
+@media (max-width: 600px) {
+  .music-control {
+    bottom: 20px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+  }
+  .music-icon {
+    font-size: 1.3rem;
   }
 }
